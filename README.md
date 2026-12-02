@@ -13,7 +13,11 @@
   <p>Webアプリ、デスクトップツール、Minecraft Mod、自宅サーバー周りの開発などをしています。</p>
   <img src="https://skillicons.dev/icons?i=go,ts,js,react,vite,tauri,java,python,docker,linux,cloudflare,git,github,vscode" />
   <br><br>
-  <img src="./assets/github-stats.svg" alt="GitHub Stats" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg" />
+    <img alt="GitHub Stats" src="./assets/github-stats-light.svg" />
+  </picture>
 </div>
 
 ---
