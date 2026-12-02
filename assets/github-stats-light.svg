@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="259" viewBox="0 0 920 259" role="img" aria-labelledby="card-title card-desc">
   <title id="card-title">Kyonshi&#39;s GitHub Stats</title>
-  <desc id="card-desc">GitHub stats for kyonshi0104: 12 stars, 242 commits, 2 pull requests, 0 issues, contributed to 6 repositories.</desc>
+  <desc id="card-desc">GitHub stats for kyonshi0104: 12 stars, 234 commits, 2 pull requests, 0 issues, contributed to 6 repositories.</desc>
   
     <style>
       
@@ -94,7 +94,7 @@
           <path class="icon" d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z" />
         </svg>
         <text x="48" y="139" class="stat-label">Total Commits</text>
-        <text x="272" y="139" text-anchor="end" class="stat-value">242</text>
+        <text x="272" y="139" text-anchor="end" class="stat-value">234</text>
       </g>
       <g class="fade" style="animation-delay: 0.16s">
         <svg x="24" y="156" width="15" height="15" viewBox="0 0 16 16" aria-hidden="true">
