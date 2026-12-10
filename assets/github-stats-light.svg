@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="259" viewBox="0 0 920 259" role="img" aria-labelledby="card-title card-desc">
   <title id="card-title">Kyonshi&#39;s GitHub Stats</title>
-  <desc id="card-desc">GitHub stats for kyonshi0104: 17 stars, 246 commits, 3 pull requests, 0 issues, contributed to 6 repositories.</desc>
+  <desc id="card-desc">GitHub stats for kyonshi0104: 17 stars, 248 commits, 3 pull requests, 0 issues, contributed to 6 repositories.</desc>
   
     <style>
       
@@ -72,7 +72,7 @@
     
     <g>
       <rect x="774" y="19" width="122" height="22" rx="11" class="badge-bg" />
-      <text x="835" y="34" text-anchor="middle" class="badge-text">Updated 2026-12-09</text>
+      <text x="835" y="34" text-anchor="middle" class="badge-text">Updated 2026-12-10</text>
     </g>
   </g>
 
@@ -94,7 +94,7 @@
           <path class="icon" d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z" />
         </svg>
         <text x="48" y="139" class="stat-label">Total Commits</text>
-        <text x="272" y="139" text-anchor="end" class="stat-value">246</text>
+        <text x="272" y="139" text-anchor="end" class="stat-value">248</text>
       </g>
       <g class="fade" style="animation-delay: 0.16s">
         <svg x="24" y="156" width="15" height="15" viewBox="0 0 16 16" aria-hidden="true">
@@ -131,45 +131,45 @@
     <rect x="308" y="90" width="304" height="10" rx="5" class="track" />
     <g clip-path="url(#lang-bar-clip)">
       <g class="bar-anim">
-        <rect x="308.00" y="90" width="104.68" height="10" fill="#3178c6" />
-        <rect x="412.68" y="90" width="47.47" height="10" fill="#3572A5" />
-        <rect x="460.15" y="90" width="42.91" height="10" fill="#f1e05a" />
-        <rect x="503.06" y="90" width="31.04" height="10" fill="#663399" />
-        <rect x="534.10" y="90" width="29.21" height="10" fill="#b07219" />
-        <rect x="563.31" y="90" width="21.30" height="10" fill="#e34c26" />
-        <rect x="584.61" y="90" width="27.39" height="10" fill="#8b949e" />
+        <rect x="308.00" y="90" width="105.79" height="10" fill="#3178c6" />
+        <rect x="413.79" y="90" width="47.12" height="10" fill="#3572A5" />
+        <rect x="460.91" y="90" width="42.56" height="10" fill="#f1e05a" />
+        <rect x="503.47" y="90" width="30.70" height="10" fill="#663399" />
+        <rect x="534.18" y="90" width="28.88" height="10" fill="#b07219" />
+        <rect x="563.06" y="90" width="21.58" height="10" fill="#e34c26" />
+        <rect x="584.64" y="90" width="27.36" height="10" fill="#8b949e" />
       </g>
     </g>
     
       <g class="fade" style="animation-delay: 0.12s">
         <circle cx="313.0" cy="134" r="4.5" fill="#3178c6" />
         <text x="324.0" y="138" class="lang-name">TypeScript</text>
-        <text x="450.0" y="138" text-anchor="end" class="lang-pct">34.4%</text>
+        <text x="450.0" y="138" text-anchor="end" class="lang-pct">34.8%</text>
       </g>
       <g class="fade" style="animation-delay: 0.17s">
         <circle cx="465.0" cy="134" r="4.5" fill="#3572A5" />
         <text x="476.0" y="138" class="lang-name">Python</text>
-        <text x="602.0" y="138" text-anchor="end" class="lang-pct">15.6%</text>
+        <text x="602.0" y="138" text-anchor="end" class="lang-pct">15.5%</text>
       </g>
       <g class="fade" style="animation-delay: 0.22s">
         <circle cx="313.0" cy="163" r="4.5" fill="#f1e05a" />
         <text x="324.0" y="167" class="lang-name">JavaScript</text>
-        <text x="450.0" y="167" text-anchor="end" class="lang-pct">14.1%</text>
+        <text x="450.0" y="167" text-anchor="end" class="lang-pct">14.0%</text>
       </g>
       <g class="fade" style="animation-delay: 0.27s">
         <circle cx="465.0" cy="163" r="4.5" fill="#663399" />
         <text x="476.0" y="167" class="lang-name">CSS</text>
-        <text x="602.0" y="167" text-anchor="end" class="lang-pct">10.2%</text>
+        <text x="602.0" y="167" text-anchor="end" class="lang-pct">10.1%</text>
       </g>
       <g class="fade" style="animation-delay: 0.32s">
         <circle cx="313.0" cy="192" r="4.5" fill="#b07219" />
         <text x="324.0" y="196" class="lang-name">Java</text>
-        <text x="450.0" y="196" text-anchor="end" class="lang-pct">9.6%</text>
+        <text x="450.0" y="196" text-anchor="end" class="lang-pct">9.5%</text>
       </g>
       <g class="fade" style="animation-delay: 0.37s">
         <circle cx="465.0" cy="192" r="4.5" fill="#e34c26" />
         <text x="476.0" y="196" class="lang-name">HTML</text>
-        <text x="602.0" y="196" text-anchor="end" class="lang-pct">7.0%</text>
+        <text x="602.0" y="196" text-anchor="end" class="lang-pct">7.1%</text>
       </g>
       <g class="fade" style="animation-delay: 0.42s">
         <circle cx="313.0" cy="221" r="4.5" fill="#8b949e" />
