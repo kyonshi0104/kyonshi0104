@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="259" viewBox="0 0 920 259" role="img" aria-labelledby="card-title card-desc">
   <title id="card-title">Kyonshi&#39;s GitHub Stats</title>
-  <desc id="card-desc">GitHub stats for kyonshi0104: 17 stars, 244 commits, 3 pull requests, 0 issues, contributed to 6 repositories.</desc>
+  <desc id="card-desc">GitHub stats for kyonshi0104: 18 stars, 244 commits, 3 pull requests, 0 issues, contributed to 6 repositories.</desc>
   
     <style>
       
@@ -72,7 +72,7 @@
     
     <g>
       <rect x="774" y="19" width="122" height="22" rx="11" class="badge-bg" />
-      <text x="835" y="34" text-anchor="middle" class="badge-text">Updated 2026-12-21</text>
+      <text x="835" y="34" text-anchor="middle" class="badge-text">Updated 2026-12-22</text>
     </g>
   </g>
 
@@ -87,7 +87,7 @@
           <path class="icon" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z" />
         </svg>
         <text x="48" y="110" class="stat-label">Total Stars</text>
-        <text x="272" y="110" text-anchor="end" class="stat-value">17</text>
+        <text x="272" y="110" text-anchor="end" class="stat-value">18</text>
       </g>
       <g class="fade" style="animation-delay: 0.11s">
         <svg x="24" y="127" width="15" height="15" viewBox="0 0 16 16" aria-hidden="true">
@@ -187,7 +187,7 @@
           <path class="icon" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z" />
         </svg>
         <text x="668" y="110" class="repo-heading">Most starred</text>
-        <text x="896" y="110" text-anchor="end" class="repo-count">5</text>
+        <text x="896" y="110" text-anchor="end" class="repo-count">6</text>
         <text x="664" y="130" class="repo-name">github-readme-switcher</text>
       </g>
     
